@@ -1,0 +1,35 @@
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:#eee;
+  font-family: Arial;
+}
+
+.box{
+  background:#fff;
+  padding:25px;
+  border-radius:8px;
+  text-align:center;
+}
+
+#value{
+  display:block;
+  font-size:55px;
+  margin:15px 0;
+}
+
+.btns button{
+  padding:8px 16px;
+  font-size:16px;
+  margin:4px;
+  cursor:pointer;
+  border:none;
+  border-radius:4px;
+}
+
+#plus{ background:#4caf50; color:white; }
+#minus{ background:#e53935; color:white; }
+#reset{ background:#555; color:white; }
